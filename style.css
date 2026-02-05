@@ -1,0 +1,245 @@
+body {
+        margin: 0;
+        font-family: arial, sans-serif;
+        background-color: #f5f5dc;
+    }
+ header {
+    color: #8B4513;
+    text-align: center;
+    padding: 0px;
+    
+ }
+div img{
+  width: 100%;
+  height: 70vh;
+  display: block;
+}
+ .top-nav{
+   display: flex;
+   position: absolute;
+   top: 0;;
+   justify-content: center;
+   align-items: center;
+   flex-direction: row;
+   gap: 30px;
+   padding: 15px;
+   z-index: 1000;
+   
+
+ }
+ .top-nav a {
+   color: #041b47;
+   text-decoration: none;
+   font-weight: bold;
+   transition: color 0.5s;
+ }
+ .top-nav a:hover{
+   color: #22a8e2;
+ }
+ .featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  font-family: 'Noto Serif', serif;
+  color: #8B4513;
+}
+ .card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+  margin: 30px;
+  
+ }
+ .card:hover {
+  transform: scale(1.05);
+  background: #eec766;
+}
+#featured .card{
+    display: flex;
+    flex-direction: column;
+} 
+section{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Noto Serif', serif;
+    color: #8B4513;
+}
+#home{
+ margin-top: 80px;
+  padding: 50px;
+  text-align: center;
+}
+.sbtitle {
+  animation: fadeIn 2s ease-in;
+}
+.intro{
+    padding-top: 0px;
+    color: #333;
+    font-weight: bold;
+}
+#gallery {
+  padding: 60px 40px;
+  background-color: #F5F5DC;
+}
+
+#gallery h2 {
+  text-align: center;
+  font-family: 'Noto Serif', serif;
+  color: #8B4513;
+  margin-bottom: 40px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+.gallery-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.gallery-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+.gallery-card h3 {
+  font-family: 'Noto Serif', serif;
+  color: #8B4513;
+  margin-bottom: 10px;
+}
+.gallery-card p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+.gallery-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+#city-day {
+  padding: 60px 40px;
+  background-color: #DAA520;
+}
+
+#city-day h2 {
+  text-align: center;
+  font-family: 'Noto Serif', serif;
+  color: #8B4513;
+  margin-bottom: 40px;
+}
+.city-day-box {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  background-color: #F5F5DC;
+  padding: 30px;
+  border-radius: 16px;
+  transition: transform 0.4s ease, background-color 0.4s ease;
+}
+.city-day-box:hover {
+  transform: scale(1.02);
+  background-color: #fff;
+}
+.city-day-text {
+  max-width: 400px;
+  text-align: left;
+}
+
+.city-day-text h3 {
+  font-family: 'Noto Serif', serif;
+  font-size: 28px;
+  color: #8B4513;
+  margin-bottom: 15px;
+}
+
+.city-day-text p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.city-day-image img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+.city-day-box:hover img {
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .city-day-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .city-day-text {
+    text-align: center;
+  }
+}
+#submit {
+  padding: 60px 40px;
+  background-color: #F5F5DC;
+  text-align: center;
+}
+#submit h2 {
+  font-family: 'Noto Serif', serif;
+  color: #8B4513;
+  margin-bottom: 40px;
+}
+.submit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+.submit-form input,
+.submit-form textarea {
+  padding: 12px;
+  border: 2px solid #DAA520;
+  border-radius: 8px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.submit-form input:focus,
+.submit-form textarea:focus {
+  border-color: #8B4513;
+  box-shadow: 0 0 5px #8B4513;
+  outline: none;
+}
+.submit-form button {
+  background-color: #8B4513;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+.submit-form button:hover {
+  background-color: #DAA520;
+  transform: scale(1.05);
+}
+@media (max-width: 600px) {
+  .submit-form {
+    width: 90%;
+    margin: 0 auto;
+  }
+}
